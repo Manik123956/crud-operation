@@ -1,0 +1,97 @@
+ <%- include("partials/header") %>
+
+<div class="dashboard fade-in">
+
+    <div class="top-bar">
+
+        <h1 class="gradient-text">
+            User Dashboard
+        </h1>
+
+
+        <div class="top-controls">
+
+            <input
+            type="text"
+            id="search"
+            placeholder="Search users..."
+            class="search-bar"
+            >
+
+
+            <a href="/create" class="btn add-user-btn">
+                + Add User
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="card-container">
+
+        <% users.forEach(user=>{ %>
+
+            <div class="user-card slide-up">
+
+                <div class="avatar-circle">
+                    <%= user.first_name.charAt(0) %>
+                </div>
+
+
+                <h3>
+                    <%= user.first_name %>
+                    <%= user.last_name %>
+                </h3>
+
+
+                <p class="email">
+                    <%= user.email %>
+                </p>
+
+
+                <div class="badge-row">
+
+                    <span class="badge job">
+                        <%= user.job %>
+                    </span>
+
+                    <span class="badge gender">
+                        <%= user.gender %>
+                    </span>
+
+                </div>
+
+
+                <div class="btn-row">
+
+                    <a
+                    href="/edit/<%= user.id %>"
+                    class="btn edit"
+                    >
+                        Edit
+                    </a>
+
+
+                    <form
+                    action="/users/<%= user.id %>?_method=DELETE"
+                    method="POST"
+                    >
+
+                        <button class="btn delete">
+                            Delete
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        <% }) %>
+
+    </div>
+
+</div>
+
+<%- include("partials/footer") %>

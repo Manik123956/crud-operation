@@ -1,0 +1,36 @@
+[
+  [
+    {
+      "id": "1",
+      "first_name": "Maniklal",
+      "last_name": "Mandal",
+      "email": "maniklal@example.com",
+      "job": "Web Developer",
+      "gender": "Male"
+    }
+  ],
+  {
+    "id": 4,
+    "first_name": "suraj",
+    "last_name": "Mondal",
+    "email": "suraj7646872@gmail.com",
+    "gender": "Male",
+    "job": "developer"
+  },
+  {
+    "id": 4,
+    "first_name": "Maniklal",
+    "last_name": "Mondal",
+    "email": "mm32748045@gmail.com",
+    "job": "developer",
+    "gender": "Male"
+  },
+  {
+    "id": 4,
+    "first_name": "Maniklal",
+    "last_name": "Mondal",
+    "email": "mm32748045@gmail.com",
+    "job": "developer",
+    "gender": "Male"
+  }
+]

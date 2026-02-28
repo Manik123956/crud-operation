@@ -1,0 +1,35 @@
+ <%- include("partials/header") %>
+
+<h1>Trash</h1>
+
+<div class="card-container">
+
+<% trash.forEach(user=>{ %>
+
+<div class="card">
+
+<h3>
+<%=user.first_name%>
+<%=user.last_name%>
+</h3>
+
+<p><%=user.email%></p>
+
+<form
+action="/restore/<%=user.id%>"
+method="POST"
+>
+
+<button class="btn restore">
+Restore
+</button>
+
+</form>
+
+</div>
+
+<% }) %>
+
+</div>
+
+<%- include("partials/footer") %>

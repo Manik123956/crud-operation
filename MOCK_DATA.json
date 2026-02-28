@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "first_name": "Maniklal",
+    "last_name": "Mandal",
+    "email": "maniklal@email.com",
+    "gender": "Male",
+    "job": "Developer"
+  },
+  {
+    "id": 2,
+    "first_name": "yubaraj",
+    "last_name": "hazra",
+    "email": "yubraj@gmail.com",
+    "gender": "Male",
+    "job": "developer"
+  },
+  {
+    "id": 3,
+    "first_name": "manish",
+    "last_name": "ghosh",
+    "email": "manishghosh@gmail.com",
+    "gender": "Male",
+    "job": "developer"
+  }
+]

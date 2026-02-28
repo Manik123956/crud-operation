@@ -1,0 +1,58 @@
+ <%- include("partials/header") %>
+
+<div class="form-card fade">
+
+<h2>Edit User</h2>
+
+<form
+action="/users/<%=user.id%>?_method=PUT"
+method="POST"
+>
+
+<input
+name="first_name"
+value="<%=user.first_name%>"
+required
+>
+
+<input
+name="last_name"
+value="<%=user.last_name%>"
+required
+>
+
+<input
+name="email"
+value="<%=user.email%>"
+required
+>
+
+<input
+name="job"
+value="<%=user.job%>"
+required
+>
+
+<select name="gender">
+
+<option
+<%=user.gender=="Male"?"selected":""%>>
+Male
+</option>
+
+<option
+<%=user.gender=="Female"?"selected":""%>>
+Female
+</option>
+
+</select>
+
+<button class="btn add">
+Update
+</button>
+
+</form>
+
+</div>
+
+<%- include("partials/footer") %>
